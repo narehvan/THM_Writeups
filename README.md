@@ -40,6 +40,7 @@ The complete list in this repo. Each challenge has its own README file describin
 
 | Challenge      | Link                                      |
 | -------------- | ----------------------------------------- |
+| Billing        | https://tryhackme.com/room/billing        |
 | Domino         | https://tryhackme.com/room/domino         |
 | Dead Drop      | https://tryhackme.com/room/dead-drop      |
 | Silent Monitor | https://tryhackme.com/room/silent-monitor |
