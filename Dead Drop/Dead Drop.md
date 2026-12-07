@@ -88,7 +88,7 @@ We're given 3 IP addresses and only one is reachable:
 ```bash
 ping -c 1 192.168.11.100
 PING 192.168.11.100 (192.168.11.100) 56(84) bytes of data.
-^C
+
 --- 192.168.11.100 ping statistics ---
 1 packets transmitted, 0 received, 100% packet loss, time 0ms
 ```
@@ -96,7 +96,7 @@ PING 192.168.11.100 (192.168.11.100) 56(84) bytes of data.
 ```bash
 ping -c 1 192.168.11.51 
 PING 192.168.11.51 (192.168.11.51) 56(84) bytes of data.
-^C
+
 --- 192.168.11.51 ping statistics ---
 1 packets transmitted, 0 received, 100% packet loss, time 0ms
 ```
