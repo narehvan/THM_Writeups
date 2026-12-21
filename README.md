@@ -38,9 +38,10 @@ The "Border" theme (https://community.obsidian.md/themes/border) is the one used
 # The collection
 The complete list in this repo. Each challenge has its own README file describing details about that challenge. Navigation is easier when the whole repo is opened in Obsidian.
 
-| Challenge      | Link                                      |
-| -------------- | ----------------------------------------- |
-| Billing        | https://tryhackme.com/room/billing        |
-| Domino         | https://tryhackme.com/room/domino         |
-| Dead Drop      | https://tryhackme.com/room/dead-drop      |
-| Silent Monitor | https://tryhackme.com/room/silent-monitor |
+| Challenge                 | Link                                                    |
+| ------------------------- | ------------------------------------------------------- |
+| Billing                   | https://tryhackme.com/room/billing                      |
+| Domino                    | https://tryhackme.com/room/domino                       |
+| Dead Drop                 | https://tryhackme.com/room/dead-drop                    |
+| Silent Monitor            | https://tryhackme.com/room/silent-monitor               |
+| SQ1 - The Unwinnable Game | https://tryhackme.com/room/sq1-the-unwinnable-game-se4d |
