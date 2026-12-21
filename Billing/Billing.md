@@ -3,10 +3,10 @@ Title: Billing
 Description: Some mistakes can be costly
 Link: https://tryhackme.com/room/billing
 Topics:
-  - privilege escalation
   - fail2ban
   - reverse-shell
   - sudo
+  - privilege-escalation
 Tools:
   - nmap
   - feroxbuster

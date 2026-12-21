@@ -2,29 +2,29 @@
 Title: Dead Drop
 Description: Every dead drop points inward. Chain your findings, pivot through the gaps, and follow the trail until nothing is out of reach.
 Link: https://tryhackme.com/room/dead-drop
-Topics: 
-- SQL injection
-- information disclosure
-- password cracking
-- APK reverse engineering
-- credential reuse
-- pivoting
-- SOCKS tunneling
-- Active Directory enumeration
-- ACL abuse
-- privilege escalation
+Topics:
+  - SQL injection
+  - information disclosure
+  - password cracking
+  - APK reverse engineering
+  - credential reuse
+  - pivoting
+  - SOCKS tunneling
+  - Active Directory enumeration
+  - ACL abuse
+  - privilege-escalation
 Tools:
-- nmap
-- feroxbuster
-- Burp Suite
-- curl
-- John the Ripper
-- jadx
-- ssh
-- proxychains4
-- xfreerdp
-- PowerShell AD module
-- BloodHound
+  - nmap
+  - feroxbuster
+  - Burp Suite
+  - curl
+  - John the Ripper
+  - jadx
+  - ssh
+  - proxychains4
+  - xfreerdp
+  - PowerShell AD module
+  - BloodHound
 THM Difficulty: Medium
 THM Estimation: 90 minutes
 ---
